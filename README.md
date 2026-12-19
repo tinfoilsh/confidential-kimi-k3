@@ -1,3 +1,5 @@
+> This repository is no longer maintained. We now use the inference monorepo: [tinfoilsh/inference](https://github.com/tinfoilsh/inference).
+
 # Confidential Kimi K3
 
 Kimi K3 (2.8T-parameter MoE, MXFP4, multimodal) served with vLLM on a single
